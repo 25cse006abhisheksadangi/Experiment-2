@@ -18,8 +18,8 @@ class test22 {
                       
 
 
-              System.out.println("Two largest numbers:"+arr[0] + "and" +arr[1]);
-              System.out.println("Two smallest numbers:"+arr[n-2] + "and" +arr[n-1]);
+              System.out.println("Two smallest numbers:"+arr[0] + "and" +arr[1]);
+              System.out.println("Two largest numbers:"+arr[n-2] + "and" +arr[n-1]);
 
         }
 }
